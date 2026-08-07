@@ -3,3 +3,5 @@ Python : 3.14.5
 numpy : 2.5.1
 pandas : 3.0.5                              
 matplotlib : 3.11.1   
+
+Main branch update
